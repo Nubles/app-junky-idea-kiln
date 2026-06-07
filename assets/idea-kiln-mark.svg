@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Idea Kiln mark</title>
+  <desc id="desc">A glowing kiln turning idea sparks into a bright prototype gem.</desc>
+  <defs>
+    <linearGradient id="bg" x1="24" y1="16" x2="138" y2="146" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#312e81"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <radialGradient id="fire" cx="50%" cy="58%" r="48%">
+      <stop stop-color="#fef3c7"/>
+      <stop offset=".48" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#ef4444"/>
+    </radialGradient>
+  </defs>
+  <rect width="160" height="160" rx="34" fill="url(#bg)"/>
+  <path d="M43 62h74l12 64H31l12-64Z" fill="#111827"/>
+  <path d="M54 72h52l7 42H47l7-42Z" fill="url(#fire)"/>
+  <path d="M61 62c0-18 12-30 19-38 8 8 19 20 19 38" fill="none" stroke="#dbeafe" stroke-width="8" stroke-linecap="round"/>
+  <path d="M80 76l17 17-17 17-17-17 17-17Z" fill="#ecfeff"/>
+  <path d="M80 81l12 12-12 12-12-12 12-12Z" fill="#38bdf8"/>
+  <circle cx="38" cy="37" r="5" fill="#fde68a"/>
+  <circle cx="118" cy="33" r="4" fill="#a7f3d0"/>
+  <circle cx="127" cy="59" r="3" fill="#fde68a"/>
+</svg>

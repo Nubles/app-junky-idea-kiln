@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Idea Kiln</title>
+    <meta name="description" content="Shape rough app and game ideas into scored, copyable prototype briefs.">
+    <link rel="icon" href="./assets/idea-kiln-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero" aria-labelledby="title">
+        <div class="hero-copy">
+          <img src="./assets/idea-kiln-mark.svg" alt="" aria-hidden="true">
+          <div>
+            <h1 id="title">Idea Kiln</h1>
+            <p>Shape a rough spark into a scored, shippable App Junky prototype brief.</p>
+          </div>
+        </div>
+        <aside class="score-card" aria-label="Readiness score">
+          <span>Readiness</span>
+          <strong id="score">0</strong>
+          <div class="meter" aria-hidden="true"><div id="meterFill"></div></div>
+          <p id="scoreLabel">Start shaping the spark.</p>
+        </aside>
+      </section>
+
+      <section class="workspace">
+        <form class="panel form-panel" id="ideaForm">
+          <label>
+            Idea title
+            <input id="ideaTitle" type="text" autocomplete="off" placeholder="Pocket Quest Cartographer">
+          </label>
+          <label>
+            Audience
+            <input id="audience" type="text" autocomplete="off" placeholder="Players who like tiny map puzzles">
+          </label>
+          <label>
+            Core hook
+            <textarea id="hook" rows="4" placeholder="A one-screen tool or game with one clear interaction."></textarea>
+          </label>
+          <label>
+            Prototype promise
+            <textarea id="promise" rows="4" placeholder="What someone can actually do in the GitHub Pages prototype."></textarea>
+          </label>
+          <div class="button-row">
+            <button class="primary" type="button" id="copyBrief">Copy Brief</button>
+            <button type="button" id="resetBrief">Reset</button>
+          </div>
+        </form>
+
+        <section class="panel sliders" aria-label="Idea scores">
+          <div class="panel-title">
+            <h2>Score the spark</h2>
+            <span id="slug">app-junky-idea-kiln</span>
+          </div>
+          <label>
+            Useful
+            <input id="useful" type="range" min="1" max="10" value="6">
+          </label>
+          <label>
+            Fun
+            <input id="fun" type="range" min="1" max="10" value="6">
+          </label>
+          <label>
+            Novel
+            <input id="novel" type="range" min="1" max="10" value="5">
+          </label>
+          <label>
+            Shippable today
+            <input id="ship" type="range" min="1" max="10" value="8">
+          </label>
+          <div class="chips" id="chips"></div>
+        </section>
+
+        <aside class="panel brief-panel" aria-label="Generated prototype brief">
+          <div class="panel-title">
+            <h2>Prototype brief</h2>
+            <span id="saveState">Saved locally</span>
+          </div>
+          <pre id="briefOutput"></pre>
+        </aside>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
